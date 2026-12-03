@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Back-end
+server/node_modules
+server/dist
+server/.env
+.env

@@ -1,0 +1,516 @@
+.cobrancas {
+  width: 100%;
+}
+
+.headerCobrancas {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.tituloCobrancas {
+  font-size: 32px;
+  color: #111827;
+}
+
+.subtituloCobrancas {
+  color: #64748b;
+  margin-top: 6px;
+}
+
+.lancarDespesa {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  min-width: 200px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.lancarDespesa:hover {
+  background: linear-gradient(135deg, #4338ca, #4f46e5);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+}
+
+/* Cards responsivos */
+.cardsCobrancas {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 70px;
+}
+
+.cardsCobrancas > * {
+  min-width: 0;
+  width: 100%;
+}
+
+/* Filtros */
+.filtrosCobrancas {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 22px;
+  margin-top: 26px;
+
+  display: flex;
+  align-items: flex-end;
+  gap: 18px;
+  flex-wrap: wrap;
+
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+}
+
+.searchBox {
+  flex: 1;
+  min-width: 280px;
+  height: 46px;
+  border: 1px solid #d8dee8;
+  border-radius: 8px;
+  background-color: #ffffff;
+
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  gap: 10px;
+}
+
+.searchIcon {
+  color: #64748b;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.searchInput {
+  width: 100%;
+  border: none;
+  outline: none;
+  color: #0f172a;
+  font-size: 14px;
+  background: transparent;
+  min-width: 0;
+}
+
+.searchInput::placeholder {
+  color: #8a94a6;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.filterGroup label {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.selectFilter {
+  width: 170px;
+  height: 46px;
+  border: 1px solid #d8dee8;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #0f172a;
+  padding: 0 12px;
+  outline: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.exportButton {
+  height: 46px;
+  border: 1px solid #d8dee8;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #0f172a;
+  padding: 0 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.exportButton:hover {
+  background-color: #f8fafc;
+}
+
+/* Tabela */
+.tabelaContainer {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  margin-top: 26px;
+
+  overflow-x: auto;
+  overflow-y: visible;
+
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+}
+
+.tabelaCobrancas {
+  width: 100%;
+  min-width: 1320px;
+  border-collapse: collapse;
+}
+
+.tabelaCobrancas thead {
+  background-color: #f8fafc;
+}
+
+.tabelaCobrancas th {
+  text-align: left;
+  padding: 18px 20px;
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 700;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.tabelaCobrancas td {
+  padding: 18px 20px;
+  font-size: 14px;
+  color: #0f172a;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.tabelaCobrancas tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+.infoCobranca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatarCobranca {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #eef2ff;
+  color: #4f46e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.infoCobranca strong {
+  display: block;
+  font-size: 14px;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.infoCobranca span {
+  display: block;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.statusPago {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background-color: #dcfce7;
+  color: #15803d;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.statusPendente {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background-color: #ffedd5;
+  color: #c2410c;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.statusAtrasado {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.statusDespesas {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  font-size: 13px;
+  font-weight: 700;
+  min-width: 105px;
+}
+
+.valorTotal {
+  display: inline-block;
+  max-width: 120px;
+  white-space: normal;
+  line-height: 1.3;
+}
+
+.statusText {
+  display: inline-block;
+  max-width: 105px;
+  white-space: normal;
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* Ações */
+.acoesTabela {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.acoesTabela button {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #d8dee8;
+  border-radius: 8px;
+  background-color: #ffffff;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.acoesTabela button:hover {
+  background-color: #f1f5f9;
+}
+
+.botaoAcao {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #d8dee8;
+  border-radius: 8px;
+  background-color: #ffffff;
+  cursor: pointer;
+  font-size: 15px;
+  text-decoration: none;
+  color: #0f172a;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.botaoAcao:hover {
+  background-color: #f1f5f9;
+}
+
+.menuWrapper {
+  position: relative;
+}
+
+.menuAcoes {
+  position: absolute;
+  top: 44px;
+  right: 0;
+  z-index: 30;
+
+  width: 230px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
+  padding: 6px;
+}
+
+.menuAcoes button,
+.menuAcoes a {
+  width: 100%;
+  min-height: 38px;
+  border: none;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #0f172a;
+  font-size: 14px;
+  text-align: left;
+  padding: 10px 12px;
+  cursor: pointer;
+  text-decoration: none;
+
+  display: flex;
+  align-items: center;
+}
+
+.menuAcoes button:hover,
+.menuAcoes a:hover {
+  background-color: #f8fafc;
+}
+
+.menuAcoes .acaoPerigosa {
+  color: #b91c1c;
+}
+
+.menuAcoes .acaoPerigosa:hover {
+  background-color: #fee2e2;
+}
+
+.semResultados {
+  text-align: center;
+  color: #64748b;
+  padding: 28px !important;
+}
+
+.rodapeTabela {
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.rodapeTabela span {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.paginacao {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.paginacao button {
+  min-width: 36px;
+  height: 36px;
+  border: 1px solid #d8dee8;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #0f172a;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.paginacao button:hover {
+  background-color: #f1f5f9;
+}
+
+.paginaAtiva {
+  background: linear-gradient(135deg, #4f46e5, #6366f1) !important;
+  color: #ffffff !important;
+  border: none !important;
+}
+
+/* Notebook menor */
+@media (max-width: 1500px) {
+  .cardsCobrancas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .cardsCobrancas {
+    margin-top: 46px;
+  }
+
+  .filtrosCobrancas {
+    align-items: stretch;
+  }
+
+  .searchBox {
+    min-width: 100%;
+    width: 100%;
+  }
+
+  .filterGroup {
+    flex: 1;
+    min-width: 180px;
+  }
+
+  .selectFilter {
+    width: 100%;
+  }
+
+  .exportButton {
+    margin-left: 0;
+  }
+}
+
+/* Celular */
+@media (max-width: 768px) {
+  .headerCobrancas {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tituloCobrancas {
+    font-size: 28px;
+  }
+
+  .subtituloCobrancas {
+    font-size: 15px;
+  }
+
+  .lancarDespesa {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .cardsCobrancas {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .filtrosCobrancas {
+    padding: 18px;
+  }
+
+  .filterGroup {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  .exportButton {
+    width: 100%;
+  }
+
+  .rodapeTabela {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Celular pequeno */
+@media (max-width: 420px) {
+  .tituloCobrancas {
+    font-size: 26px;
+  }
+
+  .lancarDespesa {
+    padding: 13px 20px;
+    font-size: 15px;
+  }
+
+  .tabelaCobrancas {
+    min-width: 1180px;
+  }
+}

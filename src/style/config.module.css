@@ -1,0 +1,286 @@
+.configuracoes {
+  width: 100%;
+}
+
+.headerConfiguracoes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 38px;
+}
+
+.tituloConfiguracoes {
+  font-size: 32px;
+  color: #111827;
+}
+
+.subtituloConfiguracoes {
+  color: #64748b;
+  margin-top: 6px;
+}
+
+.salvarButton {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  min-width: 200px;
+  white-space: nowrap;
+}
+
+.salvarButton:hover {
+  background: linear-gradient(135deg, #4338ca, #4f46e5);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+}
+
+.configGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.configCard,
+.configCardFull {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 26px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+  min-width: 0;
+}
+
+.configCard h2,
+.configCardFull h2 {
+  font-size: 20px;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.cardDescription {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+  min-width: 0;
+}
+
+.formGroup label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  width: 100%;
+  border: 1px solid #d8dee8;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 14px;
+  outline: none;
+  color: #0f172a;
+  background-color: #ffffff;
+  min-width: 0;
+}
+
+.formGroup textarea {
+  min-height: 105px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.campoAjuda {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.switchRow,
+.preferenceRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding-top: 14px;
+  margin-top: 10px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.preferenceRow {
+  padding: 18px 0;
+}
+
+.preferenceRow:first-of-type {
+  margin-top: 10px;
+}
+
+.switchRow strong,
+.preferenceRow strong {
+  display: block;
+  font-size: 14px;
+  color: #111827;
+  margin-bottom: 4px;
+}
+
+.switchRow span,
+.preferenceRow span {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.4;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 52px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+.switch input {
+  display: none;
+}
+
+.switch span {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #cbd5e1;
+  border-radius: 999px;
+  transition: 0.2s;
+}
+
+.switch span::before {
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  left: 3px;
+  top: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.2s;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
+}
+
+.switch input:checked + span {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+}
+
+.switch input:checked + span::before {
+  transform: translateX(22px);
+}
+
+.configCardFull {
+  margin-top: 26px;
+  grid-column: 1 / -1;
+}
+
+/* NOTEBOOK / TELA MÉDIA */
+
+@media (max-width: 1200px) {
+  .configGrid {
+    gap: 22px;
+  }
+
+  .configCard,
+  .configCardFull {
+    padding: 24px;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .configGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .configCardFull {
+    grid-column: auto;
+  }
+}
+
+/* CELULAR */
+
+@media (max-width: 768px) {
+  .headerConfiguracoes {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 30px;
+  }
+
+  .tituloConfiguracoes {
+    font-size: 28px;
+  }
+
+  .subtituloConfiguracoes {
+    font-size: 15px;
+  }
+
+  .salvarButton {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .configCard,
+  .configCardFull {
+    padding: 22px;
+    border-radius: 14px;
+  }
+
+  .switchRow,
+  .preferenceRow {
+    align-items: flex-start;
+  }
+}
+
+/* CELULAR PEQUENO */
+
+@media (max-width: 420px) {
+  .tituloConfiguracoes {
+    font-size: 26px;
+  }
+
+  .subtituloConfiguracoes {
+    font-size: 14px;
+  }
+
+  .configCard,
+  .configCardFull {
+    padding: 18px;
+  }
+
+  .configCard h2,
+  .configCardFull h2 {
+    font-size: 19px;
+  }
+
+  .cardDescription {
+    font-size: 13px;
+  }
+
+  .switchRow,
+  .preferenceRow {
+    gap: 14px;
+  }
+}

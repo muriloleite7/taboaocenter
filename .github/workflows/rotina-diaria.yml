@@ -1,0 +1,23 @@
+# Dispara a rotina diária do sistema (gera cobranças, atualiza atrasos, Asaas e avisos).
+# Necessário porque a hospedagem gratuita "dorme" quando ninguém usa.
+# Configure em Settings > Secrets and variables > Actions:
+#   URL_SISTEMA  -> ex.: https://taboaocenter.onrender.com
+#   CRON_SECRET  -> o mesmo valor da variável CRON_SECRET no Render
+name: Rotina diária
+
+on:
+  schedule:
+    - cron: "17 10 * * *" # todos os dias às 07:17 (horário de Brasília)
+  workflow_dispatch: {} # permite rodar manualmente pela aba Actions
+
+jobs:
+  rotina:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Acordar o servidor
+        run: curl -fsS --retry 6 --retry-delay 20 --retry-all-errors --max-time 90 "${{ secrets.URL_SISTEMA }}/api/health"
+      - name: Executar rotina
+        run: |
+          curl -fsS --retry 3 --retry-delay 20 --retry-all-errors --max-time 180 \
+            -X POST "${{ secrets.URL_SISTEMA }}/api/rotinas/diaria" \
+            -H "x-cron-secret: ${{ secrets.CRON_SECRET }}"

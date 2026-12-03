@@ -1,0 +1,369 @@
+.lancarDespesas {
+  width: 100%;
+}
+
+.headerDespesas {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.tituloDespesas {
+  font-size: 32px;
+  color: #111827;
+}
+
+.subtituloDespesas {
+  color: #64748b;
+  margin-top: 6px;
+}
+
+.formularioCard {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 40px;
+  margin-top: 30px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.section {
+  padding-bottom: 34px;
+  margin-bottom: 34px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.sectionTitle {
+  font-size: 22px;
+  color: #111827;
+  margin-bottom: 24px;
+}
+
+.gridTres {
+  display: grid;
+  grid-template-columns: minmax(260px, 1.4fr) minmax(160px, 1fr) minmax(160px, 1fr);
+  gap: 24px;
+}
+
+.gridQuatro {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.campoGrupo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.campoGrupo label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #4b5563;
+}
+
+.inputForm,
+.textareaForm {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #fcfcfd;
+  color: #111827;
+  transition: all 0.2s ease;
+  min-width: 0;
+}
+
+.inputForm {
+  height: 48px;
+  padding: 0 16px;
+}
+
+.textareaForm {
+  min-height: 100px;
+  padding: 14px 16px;
+  resize: vertical;
+}
+
+.inputForm:focus,
+.textareaForm:focus {
+  outline: none;
+  border-color: #4f46e5;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1);
+}
+
+.inputDisabled {
+  background-color: #f3f4f6;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+.inputDisabled:focus {
+  border-color: #d1d5db;
+  background-color: #f3f4f6;
+  box-shadow: none;
+}
+
+/* Busca de inquilino */
+
+.buscaWrapper {
+  position: relative;
+}
+
+.listaResultados {
+  position: absolute;
+  z-index: 20;
+  width: 100%;
+  top: 56px;
+  left: 0;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background-color: #ffffff;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+}
+
+.resultadoItem {
+  width: 100%;
+  border: none;
+  background-color: #ffffff;
+  padding: 14px 16px;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.resultadoItem:hover {
+  background-color: #f8fafc;
+}
+
+.resultadoItem h3 {
+  font-size: 14px;
+  color: #111827;
+  font-weight: 700;
+}
+
+.resultadoItem span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.semResultado {
+  padding: 14px 16px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Inquilino selecionado */
+
+.inquilinoSelecionado {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  background-color: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.inquilinoSelecionado span {
+  display: block;
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 5px;
+}
+
+.inquilinoSelecionado h3 {
+  font-size: 15px;
+  color: #111827;
+  overflow-wrap: anywhere;
+}
+
+/* Resumo */
+
+.resumoGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.resumoCard {
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 20px;
+  background-color: #ffffff;
+  min-width: 0;
+}
+
+.resumoCard span {
+  display: block;
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.resumoCard h3 {
+  font-size: 20px;
+  color: #111827;
+  overflow-wrap: anywhere;
+}
+
+.statusPendente {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background-color: #ffedd5;
+  color: #c2410c !important;
+  font-size: 14px !important;
+}
+
+/* Botões */
+
+.areaBotoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.botaoCancelar {
+  background: #ffffff;
+  color: #64748b;
+  border: 1px solid #e2e8f0;
+  padding: 12px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.botaoSalvar {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  border: none;
+  padding: 12px 40px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.botaoSalvar:hover,
+.botaoCancelar:hover {
+  opacity: 0.9;
+}
+
+/* NOTEBOOK / TELA MÉDIA */
+
+@media (max-width: 1200px) {
+  .formularioCard {
+    padding: 32px;
+  }
+
+  .gridQuatro,
+  .resumoGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .formularioCard {
+    padding: 28px;
+  }
+
+  .gridTres {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .inquilinoSelecionado {
+    grid-template-columns: 1fr;
+  }
+
+  .listaResultados {
+    position: static;
+    margin-top: 8px;
+  }
+}
+
+/* CELULAR */
+
+@media (max-width: 768px) {
+  .headerDespesas {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tituloDespesas {
+    font-size: 28px;
+  }
+
+  .subtituloDespesas {
+    font-size: 15px;
+  }
+
+  .formularioCard {
+    padding: 22px;
+    border-radius: 14px;
+  }
+
+  .sectionTitle {
+    font-size: 20px;
+  }
+
+  .gridQuatro,
+  .resumoGrid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .inputForm {
+    height: 46px;
+  }
+
+  .areaBotoes {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .botaoCancelar,
+  .botaoSalvar {
+    width: 100%;
+    padding: 13px 20px;
+  }
+}
+
+/* CELULAR PEQUENO */
+
+@media (max-width: 420px) {
+  .tituloDespesas {
+    font-size: 26px;
+  }
+
+  .subtituloDespesas {
+    font-size: 14px;
+  }
+
+  .formularioCard {
+    padding: 18px;
+  }
+
+  .section {
+    padding-bottom: 28px;
+    margin-bottom: 28px;
+  }
+
+  .sectionTitle {
+    font-size: 19px;
+  }
+
+  .resumoCard {
+    padding: 18px;
+  }
+}
