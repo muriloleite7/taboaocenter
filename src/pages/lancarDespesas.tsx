@@ -22,6 +22,7 @@ function formatarDataParaInput(data: string) {
   return "";
 }
 
+/**/
 function gerarReferenciasMeses(quantidade = 6) {
   const meses = [
     "Janeiro",
